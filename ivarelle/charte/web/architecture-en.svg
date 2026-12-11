@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380"><title>Agent architecture</title>
+
+  <defs><radialGradient id="halo" cx="70%" cy="25%" r="70%"><stop stop-color="#f8f6ea"/><stop offset="1" stop-color="#f8f6ea" stop-opacity="0"/></radialGradient></defs>
+  <rect width="800" height="380" fill="#e8ebdc"/><rect width="800" height="380" fill="url(#halo)"/>
+  <rect x="10" y="10" width="780" height="360" fill="none" stroke="#aeb8a7" stroke-opacity=".27"/>
+
+<path d="M400 108v36m0 78v20H202.5v24m197.5-24h197.5v24" fill="none" stroke="#9c7156" stroke-width="2"/>
+<rect x="245" y="30" width="310" height="78" fill="#faf8ed" stroke="#9fae9f"/><text x="400.0" y="63" text-anchor="middle" fill="#153e36" font-family="Optima,Georgia,serif" font-size="24">Employee</text><text x="400.0" y="88" text-anchor="middle" fill="#465e53" font-family="Arial,sans-serif" font-size="16">Makes the request and approves</text>
+<rect x="245" y="144" width="310" height="78" fill="#153e36" stroke="#9fae9f"/><text x="400.0" y="177" text-anchor="middle" fill="#faf5ea" font-family="Optima,Georgia,serif" font-size="24">Their AI agent</text><text x="400.0" y="202" text-anchor="middle" fill="#e0eadf" font-family="Arial,sans-serif" font-size="16">Looks up, prepares, acts</text>
+<rect x="24" y="266" width="357" height="78" fill="#faf8ed" stroke="#9fae9f"/><text x="202.5" y="299" text-anchor="middle" fill="#153e36" font-family="Optima,Georgia,serif" font-size="24">Business tools</text><text x="202.5" y="324" text-anchor="middle" fill="#465e53" font-family="Arial,sans-serif" font-size="16">On premises or in the cloud</text>
+<rect x="419" y="266" width="357" height="78" fill="#faf8ed" stroke="#9fae9f"/><text x="597.5" y="299" text-anchor="middle" fill="#153e36" font-family="Optima,Georgia,serif" font-size="24">AI model</text><text x="597.5" y="324" text-anchor="middle" fill="#465e53" font-family="Arial,sans-serif" font-size="16">Analyses relevant excerpts</text></svg>

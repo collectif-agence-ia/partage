@@ -1,0 +1,57 @@
+:root { --pine:#153e36; --ivory:#faf5ea; --muted:#465e53; --display:Optima,"Optima Nova",Georgia,serif; font:100%/1.5 Arial,sans-serif; color:var(--pine); }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--ivory); }
+.artboard { position:relative; isolation:isolate; display:grid; place-items:center; min-height:85svh; padding:3rem 1rem; text-align:center; }
+.pli { background:var(--ivory) url("papier-ivoire.svg") center bottom / 100% auto no-repeat; }
+.pyramide { color:var(--ivory); background:var(--pine); }
+.embedded .artboard { min-height:100vh; min-height:100svh; }
+.embedded .frame-nav { display:none; }
+.frame-nav { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:1.3rem; padding:1rem; }
+.frame-nav a { color:inherit; text-underline-offset:.2em; }
+.kit-locales { display:flex; flex-wrap:wrap; gap:.7rem; }
+.kit-locales [aria-current] { font-weight:700; }
+a:focus-visible { outline:3px solid #925334; outline-offset:3px; }
+.signature { display: grid; justify-items: center; position: relative; width: min(86%, 34rem); text-align: center; }
+.fold-mark {
+  width: clamp(8.8rem, min(22vw, 29vh), 16.75rem); aspect-ratio: 245 / 223;
+  position: relative; perspective: 700px;
+}
+.leaf { position: absolute; inset: 0; display: block; overflow: visible; width: 100%; height: 100%; }
+.leaf-back { transform-origin: 79% 59%; }
+.leaf-front { transform-origin: 63% 55%; }
+.light-pass, .crease-lines path { opacity: 0; }
+.crease-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.crease-lines path { transform-box: fill-box; transform-origin: center; }
+.ground-shadow {
+  position: absolute; left: 15%; right: 12%; bottom: -1%; height: 11%;
+  opacity: .68; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(ellipse, rgba(43,54,38,.22), rgba(71,68,45,.075) 48%, transparent 72%);
+}
+.leaf-front { filter: drop-shadow(1px 3px 2px rgba(34,54,41,.16)); }
+.wordmark { color: var(--pine); line-height: 0; width: clamp(14.5rem, min(32vw, 42vh), 26rem); max-width: 90%; margin: clamp(.85rem, 2.25vh, 1.6rem) 0 0; }
+.wordmark svg { width: 100%; height: auto; display: block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.signature-field { margin: 1.25rem 0 0; font: 500 .81rem/1.6 Arial,sans-serif; text-transform: uppercase; letter-spacing: .19em; color: var(--muted); }
+.pyramid { position: relative; width: min(100%, 31rem); margin-inline: auto; aspect-ratio: 1.14; display: grid; grid-template-rows: repeat(4, 1fr); gap: .28rem; }
+.pyramid-seal { position: absolute; width: 1.65rem; height: 1.65rem; bottom: calc(100% + .35rem); left: calc(50% - .825rem); opacity: 0; pointer-events: none; }
+.pyramid-seal circle { fill: #274c42; stroke: #e2b590; stroke-width: 1.3; }
+.pyramid-seal path { fill: none; stroke: #f4d5ad; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.cap-glint { position: absolute; inset: 0; z-index: -1; opacity: 0; pointer-events: none; background: linear-gradient(112deg, transparent 39%, #fff0ccaa 50%, transparent 61%); }
+.pyramid-tier {
+  display: grid; place-items: center; position: relative; isolation: isolate;
+  clip-path: polygon(var(--edge) 0, calc(100% - var(--edge)) 0, calc(100% - var(--foot)) 100%, var(--foot) 100%);
+  border-block: 1px solid #ffffff50; background: linear-gradient(110deg, var(--stone-a), var(--stone-b));
+  color: #102d26; font: 600 clamp(.94rem, 1.55vw, 1.45rem)/1.15 var(--display);
+}
+.pyramid-tier::before { content: ""; z-index: -1; position: absolute; inset: 0; background: linear-gradient(112deg, transparent 47%, #ffffff1a 47% 60%, transparent 60%); }
+.pyramid-tier.aiLabel { --edge: 50%; --foot: 37.5%; --stone-a: #edbe9d; --stone-b: #d29a78; padding-top: 8%; }
+.pyramid-tier.joinLabel { --edge: 37.5%; --foot: 25%; --stone-a: #adbfaa; --stone-b: #93ad98; }
+.pyramid-tier.cleanLabel { --edge: 25%; --foot: 12.5%; --stone-a: #90ad98; --stone-b: #83a38e; }
+.pyramid-tier.rawLabel { --edge: 12.5%; --foot: 0%; --stone-a: #436e5d; --stone-b: #335949; color: var(--ivory); }
+
+.artboard .fold-mark { width:min(37vw,27vh,12rem); }
+.artboard .wordmark { width:min(68vw,47vh,20rem); }
+.artboard .signature-field { margin:.85rem 0 0; font-size:clamp(.65rem,2.4vw,.8rem); }
+.artboard .pyramid { width:min(86%,70vh,25rem); }
+.artboard .pyramid-tier { font-size:clamp(.85rem,3.8vw,1.22rem); }
+@media print { .frame-nav {display:none} }

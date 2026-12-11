@@ -1,5 +1,5 @@
 # Ivarelle · Guide de création avec Claude
-Version 1.0 · Pin & Argile
+Version 1.1 · Pin & Argile
 
 ## Démarrer
 Décompressez le pack. Joignez ce guide, le logo adapté au fond et le gabarit du support à votre échange avec Claude. Le SVG convient aux compositions vectorielles et HTML. Choisissez le PNG si le logiciel importe mal les SVG. Le guide visuel complet est dans index.html.
@@ -16,3 +16,12 @@ Adapte le brief au format carré. Pose une question métier en deux lignes dans 
 - fonds/ : écran bureau 1920 × 1080 et mobile 1080 × 1920.
 - supports/ : bases SVG et PNG de couverture 16:9 et publication carrée. Ajouter les titres avec l’outil de présentation pour pouvoir les modifier.
 - animation/ : GIF pour les échanges, SVG pour une ouverture web. Prévoir le logo fixe si le visiteur préfère réduire les animations.
+
+## Éléments du site web
+
+Les exemples de la rubrique « La charte en mouvement » proviennent de la V1 et de la V1 bis. Ouvrez index.html, en.html ou tr.html pour les voir dans leur langue. Pour réutiliser seulement cette rubrique, décompressez Ivarelle-Kit-Web.zip et ouvrez index.html dans un navigateur. Les exemples fonctionnent hors ligne.
+
+- Dans une page web, insérez web/pli-fr.html ou web/pyramide-fr.html dans un iframe avec un titre descriptif. Remplacez fr par en ou tr selon la langue du support. Conservez les fichiers CSS, JavaScript et SVG voisins dans le même dossier. Les planches s’adaptent à leur cadre. Les animations respectent le réglage de réduction des mouvements.
+- Pour une diapositive fixe, importez le SVG de la pyramide ou la signature en relief sur le papier ivoire. Disposez les explications en regard des étages. Sous le visuel, commencez par la base.
+- Utilisez papier-sauge.svg pour un schéma et grille-atelier.svg pour un plan. Le schéma des agents est disponible en SVG dans les trois langues (architecture-fr.svg, architecture-en.svg et architecture-tr.svg). Les fichiers plan-actif.svg et plan-arret.svg illustrent les deux états. Accompagnez toujours la couleur d’un libellé.
+- styles.css contient les couleurs de marque et les nuances d’interface. web/composants.css et web/composants.js pilotent les filets de progression, le schéma, les états d’équipement et les volets du dossier. Les variables de dégradé portent les noms de leurs étages.

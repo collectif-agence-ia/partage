@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <defs><radialGradient id="halo" cx="70%" cy="25%" r="70%"><stop stop-color="#f8f6ea"/><stop offset="1" stop-color="#f8f6ea" stop-opacity="0"/></radialGradient></defs>
+  <rect width="800" height="440" fill="#e8ebdc"/><rect width="800" height="440" fill="url(#halo)"/>
+  <rect x="10" y="10" width="780" height="420" fill="none" stroke="#aeb8a7" stroke-opacity=".27"/>
+</svg>

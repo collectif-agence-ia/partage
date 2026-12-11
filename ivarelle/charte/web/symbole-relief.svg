@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 223"><g transform="translate(-20 -25)"><defs><radialGradient id="shadow"><stop stop-color="#2b3626" stop-opacity=".15"/><stop offset="1" stop-color="#2b3626" stop-opacity="0"/></radialGradient></defs><ellipse cx="145" cy="237" rx="90" ry="9" fill="url(#shadow)"/>
+        <defs><linearGradient id="reverse-tint" x1="0" x2=".9" y1=".2" y2=".8"><stop stop-color="#102f2a"/><stop offset=".46" stop-color="#244f45"/><stop offset="1" stop-color="#548574"/></linearGradient></defs>
+        <path d="M 218 52 Q 221 47 222 54 L 249 182 Q 252 198 238 198 L 174 198 Q 167 198 171 189 Z" transform="translate(0 5)" fill="#153e36"/><path d="M 218 52 Q 221 47 222 54 L 249 182 Q 252 198 238 198 L 174 198 Q 167 198 171 189 Z" fill="url(#reverse-tint)"/>
+
+        <defs><linearGradient id="front-tint" x1=".12" x2=".89" y1=".04" y2="1"><stop stop-color="#729989"/><stop offset=".24" stop-color="#548574"/><stop offset=".69" stop-color="#356458"/><stop offset="1" stop-color="#244f45"/></linearGradient>
+          <linearGradient id="bevel-light" x2=".7" y2="1"><stop stop-color="#e4ecdd" stop-opacity=".85"/><stop offset=".4" stop-color="#aac3af" stop-opacity=".3"/><stop offset="1" stop-color="#163c35" stop-opacity=".6"/></linearGradient>
+          <clipPath id="front-surface"><path d="M 75 81 Q 84 54 110 50 L 203 40 Q 220 38 214 54 L 153 210 Q 146 230 126 230 L 44 230 Q 27 230 33 213 Z"/></clipPath>
+          <linearGradient id="fold-glint"><stop stop-color="#fff9e8" stop-opacity="0"/><stop offset=".5" stop-color="#fff9e8" stop-opacity=".28"/><stop offset="1" stop-color="#fff9e8" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path d="M 75 81 Q 84 54 110 50 L 203 40 Q 220 38 214 54 L 153 210 Q 146 230 126 230 L 44 230 Q 27 230 33 213 Z" transform="translate(0 6)" fill="#163a32"/>
+        <path d="M 75 81 Q 84 54 110 50 L 203 40 Q 220 38 214 54 L 153 210 Q 146 230 126 230 L 44 230 Q 27 230 33 213 Z" transform="translate(0 3)" fill="#315a4d"/>
+        <path d="M 75 81 Q 84 54 110 50 L 203 40 Q 220 38 214 54 L 153 210 Q 146 230 126 230 L 44 230 Q 27 230 33 213 Z" fill="url(#front-tint)" stroke="url(#bevel-light)" stroke-width="1.1"/>
+
+      </g></svg>

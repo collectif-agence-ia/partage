@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="logged" viewBox="0 0 400 180">
+        <style>.oven { fill: none; stroke: #446756; stroke-width: 1.5; }
+.oven .housing { fill: #cadaC2; }
+.oven text { stroke: none; fill: #153e36; font: 21px Georgia, serif; text-anchor: middle; }
+.oven .lamp { fill: #336c54; stroke: none; }
+.logged .oven-1 .housing { fill: #efd1b9; }
+.logged .oven-1 { stroke: #9b5539; }
+.logged .oven-1 .lamp { fill: #a65030; }
+</style>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#718a79" stroke-width=".45"/></pattern></defs><rect width="400" height="180" fill="#e7ebdc"/>
+        <rect width="400" height="180" fill="url(#grid)" opacity=".34"/>
+        <g fill="none" stroke="#668575" stroke-width="1.5">
+          <path d="M17 164V17h366v147H220m-39 0H17 M17 44h127m32 0h207 M330 17v27 M78 17v27"/>
+          <path d="M183 164v-34a34 34 0 0 1 34 34 M144 44V19a25 25 0 0 1 25 25" stroke-width=".8"/>
+        </g>
+        <g transform="translate(63 61)" class="oven oven-1">
+         <rect class="housing" width="93" height="76" rx="3"/><path d="M8 9h77v48H8z M8 64h38m6 0h4m6 0h4"/>
+         <text x="46.5" y="41">1</text><circle class="lamp" cx="79" cy="64" r="4"/>
+       </g><g transform="translate(242 61)" class="oven oven-2">
+         <rect class="housing" width="93" height="76" rx="3"/><path d="M8 9h77v48H8z M8 64h38m6 0h4m6 0h4"/>
+         <text x="46.5" y="41">2</text><circle class="lamp" cx="79" cy="64" r="4"/>
+       </g>
+      </svg>
